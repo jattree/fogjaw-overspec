@@ -7,7 +7,7 @@
 FogJaw Spectrum is free community firmware for Retro Games Ltd's The Spectrum, the rubber-key one. Put your games on a USB stick, plug it in, and browse
 them like a shelf of cassettes. Pick one and play.
 
-<img src="images/shelf.png" width="720" alt="The shelf: a row of cassette spines, with the cover, details and screen of the darts game 180 above them">
+<img src="images/shelf.png" width="720" alt="The shelf: a row of cassette spines, with the cover, details and running game of Cabal above them">
 
 - **Play your own games,** not just the 48 that came with it: tapes, snapshots and disks.
 - **Play Spectrum Next games.** The machine as it is sold cannot.
