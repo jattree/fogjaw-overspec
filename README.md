@@ -36,7 +36,7 @@ It is the sister of [OverBerry](https://github.com/jattree/overberry), for THE A
   your own copy of its ROM.
 - **Games on several tapes** play as one, from an `.m3u` playlist, and the pause menu winds to any of them.
 - **Spectrum Next:** `.nex` games, with their data files beside them.
-- **NextBASIC programs, and tapes and snapshots for the Next,** started by NextZXOS, the Next's own system. *(In the next build.)*
+- **NextBASIC programs, and tapes and snapshots for the Next,** started by NextZXOS, the Next's own system. You need your own copy of it.
 - **NXC and NexClash patches:** colour versions of games you own, built on the machine from your own copy.
 - **No games are included.**
 
@@ -63,7 +63,7 @@ It is the sister of [OverBerry](https://github.com/jattree/overberry), for THE A
 
 ### The system
 
-- **Wi-Fi, wired network and Bluetooth controllers,** through USB adapters. *(In the next build. The list is below.)*
+- **Wi-Fi, wired network and Bluetooth controllers,** through USB adapters. The list is below.
 - **Signed updates** from a USB stick, which leave the previous version in place.
 - **Send a game to it from your phone** or computer, on your own network.
 - **SSH,** and a debugger for people who write Next programs (DeZog).
@@ -86,11 +86,12 @@ You need the computer and the cable **once**. After that, updates go on from a U
 
 ### Going back to stock
 
-You can put the stock firmware back at any time from the backup of your unit. We have done this on a real unit.
+You can put the stock firmware back at any time from the backup of your unit.
 
 ## Known issues
 
 - A few of the heaviest Next games drop below full speed in places. [The list](COMPATIBILITY-NEXT.md) has every figure.
+- Some titles that NextZXOS starts run below full speed, Atic Atac Remake most of all.
 - Next programs that need the Next's Raspberry Pi or its own Wi-Fi do not get past asking for it, NEXT Glider among them.
 
 ## For the technically minded
@@ -115,7 +116,7 @@ You can put the stock firmware back at any time from the backup of your unit. We
 <details>
 <summary><b>USB adapters: what the drivers are for</b></summary>
 
-The drivers are in the next build and have been tried in an emulated unit. **None of these adapters has been used on a real The Spectrum with it yet.** Many of the same ones are in daily use with
+Wi-Fi with a Realtek RTL8188EU adapter is in daily use on our own unit. **The others have been tried in an emulated unit only,** and many of the same ones are in daily use with
 [OverBerry](https://github.com/jattree/overberry).
 
 - **Wi-Fi 6:** adapters with AIC's AIC8800D80 (UGREEN AX900), which needs its maker's own files on your stick once
