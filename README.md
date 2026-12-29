@@ -1,4 +1,4 @@
-# FogJaw Spectrum
+# FogJaw OverSpec
 
 [![Support JonOverDoesIt on Ko-fi](https://img.shields.io/badge/Support%20JonOverDoesIt-Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/jonoverdoesit)
 
