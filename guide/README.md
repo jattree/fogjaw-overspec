@@ -4,7 +4,7 @@ Table of contents for the **The Spectrum** owner's knowledge base (Retro Games L
 
 Stuck right now? Go to [Troubleshooting](troubleshooting.md).
 
-This guide is about The Spectrum as it is sold, with Retro Games' own firmware. [FogJaw Spectrum](../README.md) is what this repository is for.
+This guide is about The Spectrum as it is sold, with Retro Games' own firmware. [FogJaw OverSpec](../README.md) is what this repository is for.
 
 ---
 

@@ -4,10 +4,10 @@
 
 **Your whole Spectrum collection, and Spectrum Next games, on your TV, on The Spectrum.**
 
-FogJaw Spectrum is free community firmware for Retro Games Ltd's The Spectrum, the rubber-key one. Put your games on a USB stick, plug it in, and browse
+FogJaw OverSpec is free community firmware for Retro Games Ltd's The Spectrum, the rubber-key one. Put your games on a USB stick, plug it in, and browse
 them like a shelf of cassettes. Pick one and play.
 
-<img src="images/shelf.png" width="720" alt="The shelf: a row of cassette spines, with the cover, details and running game of Cabal above them">
+<img src="images/shelf.png" width="720" alt="The shelf in its look Cinema Glass: covers in a row, and behind them Cabal, playing by itself">
 
 - **Play your own games,** not just the 48 that came with it: tapes, snapshots and disks.
 - **Play Spectrum Next games.** The machine as it is sold cannot.
@@ -21,29 +21,28 @@ them like a shelf of cassettes. Pick one and play.
 
 **Have a The Spectrum with its own firmware, and stuck?** The [owner's guide](guide/README.md) is for you: set-up, USB sticks, controllers, games that will not load.
 
-## Where it stands (December 2026)
+## Download
 
-**In development. There is no release to download yet.** FogJaw Spectrum is installed and running on our own test unit. The firmware and an installer for
-Windows, Mac and Linux will be on this page's [Releases](https://github.com/jattree/thespectrum/releases) when they are ready.
+**[The newest release](https://github.com/jattree/fogjaw-overspec/releases/latest)** has the firmware and the installer for Windows, Mac and Linux. [How to install it](#installing-it) is below.
 
-It is the sister of [OverBerry](https://github.com/jattree/overberry), for THE A1200. Its Spectrum and Next emulator is [OverSpec](https://github.com/jattree/overspec), which also runs on Windows, Mac and Linux.
+It is the sister of [OverBerry](https://github.com/jattree/overberry), for THE A1200. The Spectrum and Next in it is [OverSpec](https://github.com/jattree/overspec), our emulator, which also runs on Windows, Mac and Linux.
 
 ## Everything it does
 
 ### Your games
 
-- **Classic Spectrum:** 48K, 128K, +2, +2A, +3, Pentagon and Timex, from `.tap`, `.tzx`, `.pzx`, `.sna`, `.z80`, `.szx`, `.dsk`, `.trd`, `.scl`, `.mdr`, `.rom` and more. TR-DOS disks need
-  your own copy of its ROM.
-- **Games on several tapes** play as one, from an `.m3u` playlist, and the pause menu winds to any of them.
-- **Spectrum Next:** `.nex` games, with their data files beside them.
-- **NextBASIC programs, and tapes and snapshots for the Next,** started by NextZXOS, the Next's own system. You need your own copy of it.
+- **Classic Spectrum:** 48K, 128K, +2, +2A, +3, Pentagon and Timex, from `.tap`, `.tzx`, `.pzx`, `.sna`, `.z80`, `.szx`, `.dsk`, `.trd`, `.scl`, `.dck` and more. TR-DOS disks need
+  your own copy of its ROM, as `THESPECTRUM/ROMs/trdos.rom` on the stick.
+- **Games on several tapes** play as one, from an `.m3u` playlist of `.tap` and `.tzx` files, and the pause menu winds to any of them.
+- **Spectrum Next:** `.nex` games, with their data files beside them. (A `.nex` over 16 MB is started by NextZXOS.)
+- **NextBASIC programs, and tapes and snapshots for the Next,** started by NextZXOS, the Next's own system. [You add your own copy of it.](#adding-nextzxos)
 - **NXC and NexClash patches:** colour versions of games you own, built on the machine from your own copy.
 - **No games are included.**
 
 ### The shelf
 
 - **Four shelves:** Classic, the Top 500, Next and NXC.
-- **Six looks,** from a plain rack to Cinema Glass, a cover wall and a magazine.
+- **Six looks:** Cinema Glass, a rack of cassettes, a wall of covers, a plain one, a workbench and a magazine.
 - **Covers, screens, maps and instructions,** where your stick has them.
 - **New games join by themselves** when you plug the stick in. Moved a file? Its artwork, saves and place in your favourites go with it.
 - **Search, favourites, recently played,** and more by the same publisher, in the same style or from the same year.
@@ -51,11 +50,14 @@ It is the sister of [OverBerry](https://github.com/jattree/overberry), for THE A
 - **Free homebrew games** to download from their authors, and em00k's GetIt library for the Next.
 - **In English, Spanish and Russian.**
 
+<img src="images/looks.png" width="720" alt="The same shelf in all six looks">
+
 ### While you play
 
-<img src="images/pause-menu.png" width="560" alt="The pause menu over Cut the Rope: Resume game, Save state, Load state, Rewind gameplay, Cheats and POKEs, Performance overlay, Frame skip, Return to Carousel">
+<img src="images/pause-menu.png" width="560" alt="The pause menu over Cut the Rope: Resume game, Save state, Load state, Rewind gameplay, Cheats and POKEs, Performance overlay, Frame skip, Quit to Shelf">
 
 - **Save, load and rewind** from the pause menu.
+- **4:3 as it was, or widescreen,** and a CRT look with an old television's lines and round corners.
 - **50 or 60 Hz.** At 50 Hz the picture keeps in step with the TV.
 - **Overscan and a test card,** for a TV that cuts the edges off.
 - **Keys on a pad:** choose which keys each game's buttons press.
@@ -64,46 +66,107 @@ It is the sister of [OverBerry](https://github.com/jattree/overberry), for THE A
 ### The system
 
 - **Wi-Fi, wired network and Bluetooth controllers,** through USB adapters. The list is below.
-- **Signed updates** from a USB stick, which leave the previous version in place.
+- **Signed updates,** over the internet or from a USB stick. The previous version stays in place.
 - **Send a game to it from your phone** or computer, on your own network.
-- **SSH,** and a debugger for people who write Next programs (DeZog).
+- **SSH,** with a key of your own from the stick, and a debugger for people who write Next programs (DeZog).
 
 ## What runs
 
 **[The lists](COMPATIBILITY.md):** every Next game we have timed on a real The Spectrum, and the 42,427 classic files the emulator was tried on.
 
-## What you need to install it
+## Installing it
 
-There will be an installer for Windows, Mac and Linux. This is what to have ready.
+Have this ready:
 
 - **A USB-A to USB-A cable** (a normal USB plug on both ends) that carries data.
 - **A computer** running Windows, macOS or Linux.
-- **A screwdriver.** The case has to come off once, to reach a small button on the main board. There is nothing to solder.
+- **A screwdriver.** The case has to come off once, to reach the FEL button, a small one on the main board. There is nothing to solder.
 - **A USB stick** for your games, FAT32 or exFAT.
-- **Room for a backup** of your unit's own firmware, about 300 MB. This is made first. Keep it safe: it is what puts your unit back to stock.
+- **Room for a backup** of your unit's own firmware, about 300 MB, and twice that while it is being made and checked (650 MB). This is made first. Keep it safe: it is what puts your unit back to stock.
 
-You need the computer and the cable **once**. After that, updates go on from a USB stick.
+Then:
+
+1. Download two files from [the newest release](https://github.com/jattree/fogjaw-overspec/releases/latest): the installer for your computer, and `fogjaw-installer.fjk`, which is what it
+   installs. Unpack the installer, and put `fogjaw-installer.fjk` beside it.
+2. Start the installer. It shows a picture of every step: opening the case, the FEL button, the socket, and what the console is doing.
+   If it asks for `fogjaw-installer.fjk`, as it may on a Mac, choose it where you put it.
+3. Let it make the backup, and copy the backup's three files (`.img`, `.img.sha256` and `.img.unit`) somewhere safe.
+4. Install. Then take the cable out, close the case, and put your games stick in.
+
+**This replaces the console's own firmware, at your own risk.** We have installed it on two units of our own, and put the stock firmware back on one of them, but nobody can
+promise that nothing goes wrong with yours. If an install is cut off, start it again: the FEL button always works.
+
+You need the computer and the cable **once**. After that, updates come over your network or from a USB stick.
 
 ### Going back to stock
 
-You can put the stock firmware back at any time from the backup of your unit.
+You can put the stock firmware back at any time from the backup of your unit: with the installer and the cable, or on the console itself, with System > Restore Original Firmware
+and the backup's three files in the folder `THESPECTRUM/Stock Backup` on a USB stick.
+
+### Your games stick
+
+| Folder | What goes in |
+|---|---|
+| `Games/Classic` | Tapes, snapshots and disks. Folders in it are fine |
+| `Games/Next` | Next games, each in a folder of its own with its files |
+| `Games/NXC` | [NXC and NexClash patches](#nxc-and-nexclash-patches), and the games built from them |
+| `Games/Inbox` | Anything you have not sorted yet: Browse > USB Inbox |
+| `THESPECTRUM/ROMs` | `trdos.rom`, for TR-DOS disks |
+| `THESPECTRUM/NextZXOS` | Your copy of [NextZXOS](#adding-nextzxos) |
+| `THESPECTRUM/Updates` | An update from a stick: `fogjaw-2.5.fwu`, and `nxc-main.zip` for new NXC patches |
+| `THESPECTRUM/Stock Backup` | The backup of your unit's own firmware, to go back to it |
+
+FogJaw keeps its list of your games in `THESPECTRUM` too. Leave the files there alone.
+
+## NXC and NexClash patches
+
+These turn Classic games you own into colour versions for the Next. The Spectrum builds them itself, from the games on your stick, and puts them on the NXC shelf.
+
+- **With internet:** System > Software Updates > Update NXC / NexClash Patches. It fetches the patches that are new or changed, and builds the games you have.
+- **Without:** on any computer, open [github.com/jattree/nxc](https://github.com/jattree/nxc), choose Code, then Download ZIP. Put `nxc-main.zip` in `THESPECTRUM/Updates` on your
+  stick, without unpacking it. Then choose System > Software Updates > Update NXC from USB.
+  If your Mac unpacked it for you, right-click the folder, choose Compress, and use that ZIP.
+
+Update NXC from USB also builds patches you copied into `Games/NXC` yourself. Give each a folder of its own. A patch whose game is not on your stick waits: add the game, and update again.
+
+## Adding NextZXOS
+
+Classic games and `.nex` games do not need it. NextBASIC programs, and tapes and snapshots for the Next, do, and so does the Next's own menu.
+
+1. Download the newest System/Next distribution from [specnext.com/latestdistro](https://www.specnext.com/latestdistro/). The lightweight version (`sn-lite-…zip`) has all that
+   is needed. Unpack it on your computer.
+2. Make a folder `NextZXOS` in the folder `THESPECTRUM` on your games stick. Copy `TBBLUE.FW` and the folders `dot`, `machines`, `nextzxos` and `sys` into it.
+3. Put the stick in and start a title that needs NextZXOS. It is copied into the console, once, and the title starts. To move to a newer version, put that on the stick in place of the
+   old one.
+
+## Next games with a program for the Raspberry Pi
+
+A Spectrum Next can have a Raspberry Pi inside, and some games come with a program for it. The Spectrum runs that program itself, so you need no Pi and no Pi software.
+Copy the game's whole folder, as you downloaded it, to `Games/Next` on your stick, and start it from the shelf. Do not run its `Install.bas`.
+
+These run: GTA, NEXT Glider, Balls Panic!, RainSPI and SPITest. GTA and NEXT Glider are about 5% slow at the standard 1.0 GHz, and at full speed with CPU Speed
+(System > Advanced) at 1.2 GHz.
 
 ## Known issues
 
 - A few of the heaviest Next games drop below full speed in places. [The list](COMPATIBILITY-NEXT.md) has every figure.
 - Some titles that NextZXOS starts run below full speed, Atic Atac Remake most of all.
-- Next programs that need the Next's Raspberry Pi or its own Wi-Fi do not get past asking for it, NEXT Glider among them.
+- NextZXOS started by itself cannot save to its card. Titles started from the shelf keep what they save.
+- Next programs that need the Next's own Wi-Fi do not get past asking for it. Nor do those that need its Raspberry Pi, but for the five named above.
+
+**Found something else?** This is not perfect, and we can only mend what we know about. [Open an issue](https://github.com/jattree/fogjaw-overspec/issues): say what you did, what
+you saw, and the version (System > System Information). Fixes come as updates, over the internet or from a stick.
 
 ## For the technically minded
 
 <details>
 <summary><b>What is different from the stock firmware</b></summary>
 
-| | Stock | FogJaw Spectrum |
+| | Stock | FogJaw OverSpec |
 |---|---|---|
 | Emulator | Retro Games' own | OverSpec |
 | Spectrum Next games | No | Yes |
-| Disks | No | +3, TR-DOS and Microdrive |
+| Disks | No | +3 and TR-DOS |
 | Linux | 3.4 | 6.12 |
 | Network | No | USB Wi-Fi and Ethernet adapters |
 | Bluetooth controllers | No | With a USB Bluetooth dongle |
@@ -116,7 +179,7 @@ You can put the stock firmware back at any time from the backup of your unit.
 <details>
 <summary><b>USB adapters: what the drivers are for</b></summary>
 
-Wi-Fi with a Realtek RTL8188EU adapter is in daily use on our own unit. **The others have been tried in an emulated unit only,** and many of the same ones are in daily use with
+Wi-Fi with a Realtek RTL8188EU adapter and a wired network with an ASIX AX88772E one have been used on our own units. **The others have been tried in an emulated unit only,** and many of the same ones are in daily use with
 [OverBerry](https://github.com/jattree/overberry).
 
 - **Wi-Fi 6:** adapters with AIC's AIC8800D80 (UGREEN AX900), which needs its maker's own files on your stick once
@@ -128,6 +191,11 @@ Wi-Fi with a Realtek RTL8188EU adapter is in daily use on our own unit. **The ot
 Dongles are sold with different chips under one model name. Go by the chip or the USB ID, not the name on the box.
 
 </details>
+
+## Licences
+
+FogJaw OverSpec is given away and not for sale. What others made in it, and under which terms, is in `NOTICES.txt` beside each release and on the unit. The source of the parts under
+the GNU licences (Linux, U-Boot, BusyBox, the Next's boot ROM and others), with our changes to them, is beside each release too.
 
 ## Thanks
 

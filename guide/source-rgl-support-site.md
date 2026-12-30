@@ -2,7 +2,7 @@
 
 **Summary**: The official support pages for The Spectrum: FAQ answers, firmware download, custom ROMs, controller layouts and USB stick images.
 
-**Sources**: [Retro Games, support](https://retrogames.biz/support/thespectrum/), [Retro Games, questions and answers](https://retrogames.biz/support/thespectrum/faq/), [Retro Games, firmware upgrade](https://retrogames.biz/support/thespectrum/upgrade/), [Retro Games, using custom ROMs](https://retrogames.biz/support/thespectrum/using-custom-roms/), [Retro Games, controller configuration](https://retrogames.biz/support/thespectrum/controller-configuration/), [Retro Games, disk image](https://retrogames.biz/support/thespectrum/disk-image/), [Retro Games, manuals](https://retrogames.biz/support/thespectrum/manuals/), and the `official/rgl-faq-*.txt` files
+**Sources**: [Retro Games, support](https://retrogames.biz/support/thespectrum/), [Retro Games, questions and answers](https://retrogames.biz/support/thespectrum/faq/), [Retro Games, firmware upgrade](https://retrogames.biz/support/thespectrum/upgrade/), [Retro Games, using custom ROMs](https://retrogames.biz/support/thespectrum/using-custom-roms/), [Retro Games, controller configuration](https://retrogames.biz/support/thespectrum/controller-configuration/), [Retro Games, disk image](https://retrogames.biz/support/thespectrum/disk-image/), [Retro Games, manuals](https://retrogames.biz/support/thespectrum/manuals/)
 
 **Last updated**: 2026-11-25
 

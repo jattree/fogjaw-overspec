@@ -41,8 +41,8 @@ Start with the power supply. Retro Games names it as the first thing to check fo
 
 | Symptom | Likely cause | Fix |
 | --- | --- | --- |
-| Stick not detected | exFAT or NTFS; no MBR; first partition over 32 GB | Reformat, or use a ready-made image. [USB sticks](usb-sticks.md) |
-| Stick not detected, format is right | Not enough current | Stronger charger. [Power supply](power-supply.md) |
+| Stick not detected | Not enough current | Try a stronger charger first: it costs you nothing on the stick. [Power supply](power-supply.md) |
+| Stick still not detected | exFAT or NTFS; no MBR; first partition over 32 GB | Copy your files off it, then reformat, or use a ready-made image. [USB sticks](usb-sticks.md) |
 | Some files missing from the list | Too many files in one folder (about 256) | Split into folders. [USB sticks](usb-sticks.md) |
 | A file type is not listed at all | Unsupported format | [Loading your own games](loading-your-own-games.md) |
 | Firmware update not offered | File in a folder, zipped, or stick in the wrong socket | [Firmware updates](firmware-updates.md) |

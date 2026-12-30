@@ -28,8 +28,8 @@
 - Original 48K ROM fixed Ultimate titles. → [Custom system ROMs](custom-roms.md)
 - Processor, memory and flash chip identities. → [Hardware and internals](hardware-internals.md)
 - The two spare internal USB positions. → [Hardware and internals](hardware-internals.md)
-- Light space key (Xavier Estarellas). → [Limitations and complaints](limitations-and-complaints.md)
-- No luck with TRD files (Chris). → [Loading your own games](loading-your-own-games.md)
+- Light space key. → [Limitations and complaints](limitations-and-complaints.md)
+- No luck with TRD files. → [Loading your own games](loading-your-own-games.md)
 
 ## Known errors in it
 
