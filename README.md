@@ -81,7 +81,7 @@ Have this ready:
 - **A USB-A to USB-A cable** (a normal USB plug on both ends) that carries data.
 - **A computer** running Windows, macOS or Linux.
 - **A screwdriver.** The case has to come off once, to reach the FEL button, a small one on the main board. There is nothing to solder.
-- **A USB stick** for your games, FAT32 or exFAT.
+- **A USB stick** for your games, FAT32 or exFAT. [What goes where on it](USB-STICK.md).
 - **Room for a backup** of your unit's own firmware, about 300 MB, and twice that while it is being made and checked (650 MB). This is made first. Keep it safe: it is what puts your unit back to stock.
 
 Then:
@@ -116,7 +116,7 @@ and the backup's three files in the folder `THESPECTRUM/Stock Backup` on a USB s
 | `THESPECTRUM/Updates` | An update from a stick: `fogjaw-2.5.fwu`, and `nxc-main.zip` for new NXC patches |
 | `THESPECTRUM/Stock Backup` | The backup of your unit's own firmware, to go back to it |
 
-FogJaw keeps its list of your games in `THESPECTRUM` too. Leave the files there alone.
+**[Your games stick, in full](USB-STICK.md)** has the whole layout: which files play, games on several tapes, pictures for the shelf, and what FogJaw keeps there itself.
 
 ## NXC and NexClash patches
 
