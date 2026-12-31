@@ -193,7 +193,7 @@ Wi-Fi with a Realtek RTL8188EU adapter and a wired network with an ASIX AX88772E
 - **Wi-Fi 5 and 4:** Realtek, MediaTek, Ralink and Atheros adapters
 - **Wired network:** adapters with ASIX, Realtek RTL8152/8153/8156 or SMSC chips, and an iPhone's or Android phone's connection by cable
 - **Bluetooth:** CSR8510, Broadcom BCM20702, Barrot, Realtek RTL8761BU and Realtek RTL8821CU, which has Wi-Fi in the same dongle
-- **Controllers:** wired Xbox, PlayStation, Nintendo and Logitech pads
+- **Controllers:** wired Xbox, PlayStation, Nintendo and Logitech pads, and 8BitDo's own USB adapters, which count as a wired pad: the Bluetooth page does not list them. With 2.5-20270109 or before, set the adapter to its X-input mode
 
 Dongles are sold with different chips under one model name. Go by the chip or the USB ID, not the name on the box.
 
