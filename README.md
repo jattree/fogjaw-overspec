@@ -89,9 +89,14 @@ Then:
 1. Download two files from [the newest release](https://github.com/jattree/fogjaw-overspec/releases/latest): the installer for your computer, and `fogjaw-installer.fjk`, which is what it
    installs. Unpack the installer, and put `fogjaw-installer.fjk` beside it.
 2. Start the installer. It shows a picture of every step: opening the case, the FEL button, the socket, and what the console is doing.
+   On Windows and Linux it shows **Allow access** once it has found the console: press it, and say Yes to what your computer asks. It goes no further without that.
    If it asks for `fogjaw-installer.fjk`, as it may on a Mac, choose it where you put it.
 3. Let it make the backup, and copy the backup's three files (`.img`, `.img.sha256` and `.img.unit`) somewhere safe.
 4. Install. Then take the cable out, close the case, and put your games stick in.
+
+**The installer's window does not open on Windows?** Get the newest one: since 0.3.8 it tries another way to draw its window when one does not work with your graphics driver.
+If it still does not open, [tell us](https://github.com/jattree/fogjaw-overspec/issues) and add its log: paste `%LOCALAPPDATA%\FogJaw OverSpec Installer` into the File Explorer's
+address bar to find `log.txt`.
 
 **This replaces the console's own firmware, at your own risk.** We have installed it on two units of our own, and put the stock firmware back on one of them, but nobody can
 promise that nothing goes wrong with yours. If an install is cut off, start it again: the FEL button always works.
