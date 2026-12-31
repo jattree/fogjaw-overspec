@@ -127,7 +127,7 @@ These turn Classic games you own into colour versions for the Next. The Spectrum
   stick, without unpacking it. Then choose System > Software Updates > Update NXC from USB.
   If your Mac unpacked it for you, right-click the folder, choose Compress, and use that ZIP.
 
-Update NXC from USB also builds patches you copied into `Games/NXC` yourself. Give each a folder of its own. A patch whose game is not on your stick waits: add the game, and update again.
+Update NXC from USB also builds patches you copied into `Games/NXC` yourself. Give each a folder of its own, with its `.nxb` beside it if it has one: those are its painted pictures, and "Painted scenery" in the game's menu shows them. A patch whose game is not on your stick waits: add the game, and update again.
 
 ## Adding NextZXOS
 
