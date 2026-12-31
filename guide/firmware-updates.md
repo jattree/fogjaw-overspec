@@ -4,7 +4,7 @@
 
 **Sources**: [Retro Games, firmware upgrade](https://retrogames.biz/support/thespectrum/upgrade/), [Retro Games, factory test fix](https://retrogames.biz/support/thespectrum/faq/factory-test-fix/), [the manual](https://retrogames.biz/support/thespectrum/manuals/), [Retro Games, manuals](https://retrogames.biz/support/thespectrum/manuals/), [James's Kingdom](https://sites.google.com/site/jamesskingdom/Home/computers-exposed/the-spectrum), [Retro32](https://www.retro32.com/the-spectrum/221120247846-the-spectrum-faq-games-downloads-manuals-common-issues), [Retro32, hidden games](https://www.retro32.com/blogs/articles/how-to-unlock-the-9-hidden-games-on-the-spectrum), our own check
 
-**Last updated**: 2026-11-25
+**Last updated**: 2026-12-30
 
 ---
 
@@ -42,6 +42,8 @@ Check the version afterwards by repeating step 6.
 **You cannot go back.** A firmware older than the installed build will not install (source: [Retro Games, firmware upgrade](https://retrogames.biz/support/thespectrum/upgrade/)).
 
 Retro Games provides updates at your own risk (source: [Retro Games, firmware upgrade](https://retrogames.biz/support/thespectrum/upgrade/)).
+
+This page is about Retro Games' own firmware. There is community firmware as well: [FogJaw OverSpec: community firmware](fogjaw-overspec.md).
 
 ## No update is offered
 
@@ -99,4 +101,5 @@ Only do this on a brand new unit that shows the factory test (source: [Retro Gam
 - [Power supply](power-supply.md)
 - [Compatibility](compatibility.md)
 - [Factory reset](factory-reset.md)
+- [FogJaw OverSpec: community firmware](fogjaw-overspec.md)
 - [Source: Retro Games Ltd support site](source-rgl-support-site.md)

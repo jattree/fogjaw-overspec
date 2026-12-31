@@ -129,6 +129,8 @@ These turn Classic games you own into colour versions for the Next. The Spectrum
 
 Update NXC from USB also builds patches you copied into `Games/NXC` yourself. Give each a folder of its own, with its `.nxb` beside it if it has one: those are its painted pictures, and "Painted scenery" in the game's menu shows them. A patch whose game is not on your stick waits: add the game, and update again.
 
+**You have the game, and its patch still waits?** A patch takes only the exact files it was made for. Another tape of the game, or the same one as `.tzx` where it wants a `.tap`, is not one of them. The `.nfo` beside the patch, in `Games/NXC`, lists every file it takes, with its name and MD5. Put one of those in `Games/Classic`, **named exactly as it is there**, choose Browse > Check for New Games, and update again.
+
 ## Adding NextZXOS
 
 Classic games and `.nex` games do not need it. NextBASIC programs, and tapes and snapshots for the Next, do, and so does the Next's own menu.

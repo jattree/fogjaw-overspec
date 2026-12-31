@@ -40,6 +40,7 @@ This guide is about The Spectrum as it is sold, with Retro Games' own firmware. 
 ## Maintenance
 
 - [Firmware updates](firmware-updates.md) — versions, changes, safe installation, the factory-test fix
+- [FogJaw OverSpec: community firmware](fogjaw-overspec.md) — community firmware: what it adds, what it needs, the way back, and NXC games that do not appear
 - [Factory reset](factory-reset.md) — what it erases and how it gets triggered by accident
 
 ## Hardware
