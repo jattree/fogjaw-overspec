@@ -91,7 +91,7 @@ To keep the single tapes off the shelf, put them in a folder called `Tape parts`
 
 ### `Games/NXC`: colour versions of Classic games
 
-FogJaw fills this folder. Update NXC, online or from the stick, puts the patches here and builds the games you own. [How](README.md#nxc-and-nexclash-patches).
+FogJaw fills this folder. Update NXC, online or from the stick, puts the patches here and builds the games you own. `WAITING.txt` lists those whose original is not on the stick. [How](README.md#nxc-and-nexclash-patches).
 A patch of your own goes in a folder of its own, as a `.nxc` file. Some patches have painted pictures as well, in a `.nxb` file with the same name: keep it beside the `.nxc`.
 The `.nfo` beside a patch lists the exact files of the game it takes. [When a patch waits though you have its game](README.md#nxc-and-nexclash-patches).
 
