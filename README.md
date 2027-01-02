@@ -43,7 +43,8 @@ It is the sister of [OverBerry](https://github.com/jattree/overberry), for THE A
 
 - **Four shelves:** Classic, the Top 500, Next and NXC.
 - **Six looks:** Cinema Glass, a rack of cassettes, a wall of covers, a plain one, a workbench and a magazine.
-- **Covers, screens, maps and instructions,** where your stick has them.
+- **Covers and screens:** the loading screen out of the game's own file, and **Get Covers** downloads box covers for your games. [How](USB-STICK.md#covers-and-pictures).
+- **Maps and instructions,** where your stick has them.
 - **New games join by themselves** when you plug the stick in. Moved a file? Its artwork, saves and place in your favourites go with it.
 - **Search, favourites, recently played,** and more by the same publisher, in the same style or from the same year.
 - **A museum mode** that plays through your collection by itself.
@@ -60,7 +61,7 @@ It is the sister of [OverBerry](https://github.com/jattree/overberry), for THE A
 - **4:3 as it was, or widescreen,** and a CRT look with an old television's lines and round corners.
 - **50 or 60 Hz.** At 50 Hz the picture keeps in step with the TV.
 - **Overscan and a test card,** for a TV that cuts the edges off.
-- **Keys on a pad:** choose which keys each game's buttons press.
+- **Keys on a pad:** choose which keys your pad presses, for all games at once or for one.
 - **A performance overlay** shows how hard the machine is working.
 
 ### The system
@@ -192,7 +193,7 @@ Wi-Fi with a Realtek RTL8188EU adapter and a wired network with an ASIX AX88772E
 - **Wi-Fi 6:** adapters with AIC's AIC8800D80 (UGREEN AX900), which needs its maker's own files on your stick once
 - **Wi-Fi 5 and 4:** Realtek, MediaTek, Ralink and Atheros adapters
 - **Wired network:** adapters with ASIX, Realtek RTL8152/8153/8156 or SMSC chips, and an iPhone's or Android phone's connection by cable
-- **Bluetooth:** CSR8510, Broadcom BCM20702, Barrot, Realtek RTL8761BU and Realtek RTL8821CU, which has Wi-Fi in the same dongle
+- **Bluetooth:** CSR8510, Broadcom BCM20702 (ASUS USB-BT400 from 2.5-20270111), Barrot, Realtek RTL8761BU and Realtek RTL8821CU, which has Wi-Fi in the same dongle
 - **Controllers:** wired Xbox, PlayStation, Nintendo and Logitech pads, and 8BitDo's own USB adapters, which count as a wired pad: the Bluetooth page does not list them. With 2.5-20270109 or before, set the adapter to its X-input mode
 
 Dongles are sold with different chips under one model name. Go by the chip or the USB ID, not the name on the box.

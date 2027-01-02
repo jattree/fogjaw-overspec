@@ -63,7 +63,7 @@ gamecontrollerdb.txt
 
 - **Folders are up to you.** A folder for each letter keeps a big collection tidy; the shelf sorts by name either way.
 - **The file's name is the name on the shelf,** so `Manic Miner.tzx` shows as Manic Miner.
-- **A picture for the shelf:** put the game's loading screen beside it, with the same name and the ending `.scr` (`Manic Miner.scr`, 6,912 bytes).
+- **Pictures come by themselves** where they can: the shelf shows the loading screen that is in the game's own file. [Covers and other pictures](#covers-and-pictures) are below.
 - **Unpack ZIPs first.** A game in a ZIP is not put on the shelf. The [Inbox](#gamesinbox-not-sorted-yet) can play one.
 
 ### A game on several tapes
@@ -104,6 +104,24 @@ For a quick try. What is here is not on the shelf: it is listed in **Browse > US
 - What you download with Browse ZX-Art or Homebrew Games arrives here. To put it on the shelf, move it to `Games/Classic`.
 - A game you send from your phone plays at once and is not kept on the stick.
 
+## Covers and pictures
+
+From 2.5-20270111 on, the shelf looks for a game's pictures in this order:
+
+1. **Your own:** a `.scr` file (6,912 bytes, a Spectrum screen) beside the game and with its name. `Manic Miner.scr` goes with `Manic Miner.tzx`. Add one whenever you like, and choose
+   Browse > Check for New Games or plug the stick in again.
+2. **The game's own loading screen,** out of its tape, snapshot, disk or `.nex`.
+3. **What Get Covers brought.** Online & Companion > Get Covers downloads box covers, and a screen for games that have no picture, from
+   [RetroArch's public collection](https://thumbnails.libretro.com). It needs a network or Wi-Fi adapter. You can stop it at any time; the next time it goes on from there.
+
+Get Covers goes by the file's name, so `Batman.tap` or `Commando (1985)(Elite Systems).tzx` works and `BATMN1.tap` does not. Where several games share a name, the publisher in brackets
+tells which one it is. If it is not sure, it takes none. The collection has a box for about 2,900 games, but not for some of the most famous ones, such as Manic Miner, Jetpac and Knight Lore.
+It is for 48K and 128K games: Next and NXC games are left out.
+
+The pictures are in `THESPECTRUM/covers.sqlite3`. You can delete that file at any time, and a game you move keeps its cover. **Browse > Original Covers** shows only the games with a box.
+
+There is no folder for covers or maps of your own yet.
+
 ## `THESPECTRUM`: extras, and FogJaw's own files
 
 FogJaw makes this folder the first time it sees your games. You add to it only for these:
@@ -119,8 +137,8 @@ FogJaw makes this folder the first time it sees your games. You add to it only f
 
 **Leave the rest alone.** `library.sqlite3` is the list of your games, and the other `.sqlite3` files, where you have them, are pictures and previews. FogJaw keeps them up to date itself.
 
-`gamecontrollerdb.txt`, at the top of the stick, is optional: the [community's list of controllers](https://github.com/mdqinc/SDL_GameControllerDB), for a pad FogJaw does not know.
-Settings > Controller Setup does the same by hand.
+`gamecontrollerdb.txt`, at the top of the stick, is optional: the [community's list of controllers](https://github.com/mdqinc/SDL_GameControllerDB). FogJaw has that list built in since 2.5-20270111,
+so this is only for a newer one. Settings > Controller Setup teaches it any pad by hand.
 
 ## Good to know
 

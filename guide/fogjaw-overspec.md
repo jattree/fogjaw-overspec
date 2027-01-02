@@ -10,11 +10,12 @@
 
 FogJaw OverSpec is unofficial and non-commercial, and Retro Games has nothing to do with it. Everything else in this guide is about the firmware The Spectrum comes with, unless it says otherwise.
 
-The first release came out on 30 December 2026. The newest as of 31 December is **2.5-20270110**.
+The first release came out on 30 December 2026. The newest as of 1 January 2027 is **2.5-20270111**.
 
 ## What it adds
 
 - A shelf of cassettes with your own games from a USB stick, with search and favourites.
+- Pictures for them: the loading screen out of the game's own file, and box covers to download ([below](#covers-and-pictures)).
 - Spectrum Next games, and NXC games: colour versions of classics, built on the machine from your own copy.
 - Save, load and rewind from a pause menu, widescreen, a CRT look, and 50 or 60 Hz.
 - Wi-Fi, wired network and Bluetooth controllers, through USB adapters.
@@ -55,6 +56,23 @@ Update NXC counts it as "without its game". An NXC patch changes a game byte by 
 3. Put the stick back and update NXC again.
 
 **In 2.5-20270108 and before, the name counts too.** The right file called `Alien 8.z80` is not found, and the same file called `Alien 8 (1985)(Ultimate Play The Game).z80` is. Update FogJaw first, or give the file the exact name that the `.nfo` in the game's folder in `Games/NXC` has for it, put it in `Games/Classic`, and choose Browse > Check for New Games before you update NXC.
+
+## Covers and pictures
+
+**From 2.5-20270111 on** the shelf shows a game's own loading screen, out of its tape, snapshot, disk or `.nex`. For box covers, choose **Online & Companion > Get Covers**. It downloads them from RetroArch's public collection, so The Spectrum needs a network or Wi-Fi adapter.
+
+- It finds a game by its file's name. `Batman.tap` works, `BATMN1.tap` does not.
+- Where several games have one name, put the publisher in brackets: `Commando (1985)(Elite Systems).tzx`.
+- The collection has no box for some famous games, such as Manic Miner, Jetpac and Knight Lore. Those show their loading screen.
+- A picture of your own: a `.scr` file beside the game, with its name. Then Browse > Check for New Games.
+
+There is no folder for covers or maps of your own yet.
+
+## A pad does nothing in a game
+
+Many games take only the keyboard. **Settings > Keys for All Games** (from 2.5-20270111 on) says which keys your pad presses in all of them: QAOP + Space, WASD + Space, either Sinclair joystick, five keys of your own, or none, when it is a joystick. One game can have its own, under This Game > Controls & Machine.
+
+If the pad has no Start or Select, or they do the wrong thing, go through **Settings > Controller Setup** once: it asks for both.
 
 ## An 8BitDo USB adapter: the pad connects and does nothing
 
