@@ -7,6 +7,11 @@
 FogJaw OverSpec is free community firmware for Retro Games Ltd's The Spectrum, the rubber-key one. Put your games on a USB stick, plug it in, and browse
 them like a shelf of cassettes. Pick one and play.
 
+> **This firmware is for The Spectrum, Retro Games Ltd's console of 2024. It is not for a ZX Spectrum Next,** and cannot be installed on one. It lets The Spectrum play Next games, by emulation.
+>
+> **It is an unofficial community project.** It is not made, endorsed or supported by Retro Games Ltd, by SpecNext Ltd and the ZX Spectrum Next team, or by Sky UK Limited, Amstrad or
+> Sinclair Research. Their names are used only to say what it runs on and what it plays. Please do not ask them for help with it: [ask us](https://github.com/jattree/fogjaw-overspec/issues).
+
 <img src="images/shelf.png" width="720" alt="The shelf in its look Cinema Glass: covers in a row, and behind them Cabal, playing by itself">
 
 - **Play your own games,** not just the 48 that came with it: tapes, snapshots and disks.
@@ -15,9 +20,7 @@ them like a shelf of cassettes. Pick one and play.
 - **Bring a controller:** wired, or Bluetooth with a dongle.
 - **Change your mind.** You can put the stock firmware back.
 
-> **Unofficial community project.** Independent and non-commercial. **Not affiliated with, endorsed by, or supported by Retro Games Ltd, Sky UK Limited,
-> Amstrad, Sinclair Research, or SpecNext Ltd.** A modified unit is supported by the community, not by Retro Games. No Retro Games programs, official firmware
-> images, NextZXOS, or commercial games are distributed here.
+It is free and non-commercial. No Retro Games programs, official firmware images, NextZXOS, or commercial games are distributed here.
 
 **Have a The Spectrum with its own firmware, and stuck?** The [owner's guide](guide/README.md) is for you: set-up, USB sticks, controllers, games that will not load.
 
